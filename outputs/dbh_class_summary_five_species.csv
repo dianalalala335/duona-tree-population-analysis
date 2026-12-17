@@ -1,0 +1,176 @@
+census_year,species,valid_dbh_n,dbh_class_cm,count,proportion
+2017,Trema orientalis,436,1-<5,96,0.220183486239
+2017,Trema orientalis,436,5-<10,169,0.387614678899
+2017,Trema orientalis,436,10-<15,121,0.27752293578
+2017,Trema orientalis,436,15-<20,34,0.0779816513761
+2017,Trema orientalis,436,20-<25,13,0.0298165137615
+2017,Trema orientalis,436,25-<30,2,0.0045871559633
+2017,Trema orientalis,436,>=30,1,0.00229357798165
+2017,Mallotus paniculatus var. paniculatus,1078,1-<5,934,0.866419294991
+2017,Mallotus paniculatus var. paniculatus,1078,5-<10,135,0.125231910946
+2017,Mallotus paniculatus var. paniculatus,1078,10-<15,8,0.00742115027829
+2017,Mallotus paniculatus var. paniculatus,1078,15-<20,1,0.000927643784787
+2017,Mallotus paniculatus var. paniculatus,1078,20-<25,0,0
+2017,Mallotus paniculatus var. paniculatus,1078,25-<30,0,0
+2017,Mallotus paniculatus var. paniculatus,1078,>=30,0,0
+2017,Rhus chinensis var. roxburghii,36,1-<5,23,0.638888888889
+2017,Rhus chinensis var. roxburghii,36,5-<10,11,0.305555555556
+2017,Rhus chinensis var. roxburghii,36,10-<15,2,0.0555555555556
+2017,Rhus chinensis var. roxburghii,36,15-<20,0,0
+2017,Rhus chinensis var. roxburghii,36,20-<25,0,0
+2017,Rhus chinensis var. roxburghii,36,25-<30,0,0
+2017,Rhus chinensis var. roxburghii,36,>=30,0,0
+2017,Hibiscus taiwanensis,19,1-<5,13,0.684210526316
+2017,Hibiscus taiwanensis,19,5-<10,5,0.263157894737
+2017,Hibiscus taiwanensis,19,10-<15,1,0.0526315789474
+2017,Hibiscus taiwanensis,19,15-<20,0,0
+2017,Hibiscus taiwanensis,19,20-<25,0,0
+2017,Hibiscus taiwanensis,19,25-<30,0,0
+2017,Hibiscus taiwanensis,19,>=30,0,0
+2017,Litsea cubeba,50,1-<5,40,0.8
+2017,Litsea cubeba,50,5-<10,10,0.2
+2017,Litsea cubeba,50,10-<15,0,0
+2017,Litsea cubeba,50,15-<20,0,0
+2017,Litsea cubeba,50,20-<25,0,0
+2017,Litsea cubeba,50,25-<30,0,0
+2017,Litsea cubeba,50,>=30,0,0
+2019,Trema orientalis,418,1-<5,61,0.145933014354
+2019,Trema orientalis,418,5-<10,157,0.375598086124
+2019,Trema orientalis,418,10-<15,129,0.308612440191
+2019,Trema orientalis,418,15-<20,49,0.117224880383
+2019,Trema orientalis,418,20-<25,15,0.0358851674641
+2019,Trema orientalis,418,25-<30,6,0.0143540669856
+2019,Trema orientalis,418,>=30,1,0.00239234449761
+2019,Mallotus paniculatus var. paniculatus,1281,1-<5,1064,0.830601092896
+2019,Mallotus paniculatus var. paniculatus,1281,5-<10,201,0.156908665105
+2019,Mallotus paniculatus var. paniculatus,1281,10-<15,14,0.0109289617486
+2019,Mallotus paniculatus var. paniculatus,1281,15-<20,1,0.000780640124902
+2019,Mallotus paniculatus var. paniculatus,1281,20-<25,1,0.000780640124902
+2019,Mallotus paniculatus var. paniculatus,1281,25-<30,0,0
+2019,Mallotus paniculatus var. paniculatus,1281,>=30,0,0
+2019,Rhus chinensis var. roxburghii,68,1-<5,48,0.705882352941
+2019,Rhus chinensis var. roxburghii,68,5-<10,12,0.176470588235
+2019,Rhus chinensis var. roxburghii,68,10-<15,7,0.102941176471
+2019,Rhus chinensis var. roxburghii,68,15-<20,1,0.0147058823529
+2019,Rhus chinensis var. roxburghii,68,20-<25,0,0
+2019,Rhus chinensis var. roxburghii,68,25-<30,0,0
+2019,Rhus chinensis var. roxburghii,68,>=30,0,0
+2019,Hibiscus taiwanensis,16,1-<5,10,0.625
+2019,Hibiscus taiwanensis,16,5-<10,4,0.25
+2019,Hibiscus taiwanensis,16,10-<15,2,0.125
+2019,Hibiscus taiwanensis,16,15-<20,0,0
+2019,Hibiscus taiwanensis,16,20-<25,0,0
+2019,Hibiscus taiwanensis,16,25-<30,0,0
+2019,Hibiscus taiwanensis,16,>=30,0,0
+2019,Litsea cubeba,52,1-<5,27,0.519230769231
+2019,Litsea cubeba,52,5-<10,24,0.461538461538
+2019,Litsea cubeba,52,10-<15,1,0.0192307692308
+2019,Litsea cubeba,52,15-<20,0,0
+2019,Litsea cubeba,52,20-<25,0,0
+2019,Litsea cubeba,52,25-<30,0,0
+2019,Litsea cubeba,52,>=30,0,0
+2021,Trema orientalis,379,1-<5,37,0.0976253298153
+2021,Trema orientalis,379,5-<10,122,0.321899736148
+2021,Trema orientalis,379,10-<15,120,0.316622691293
+2021,Trema orientalis,379,15-<20,66,0.174142480211
+2021,Trema orientalis,379,20-<25,22,0.0580474934037
+2021,Trema orientalis,379,25-<30,11,0.0290237467018
+2021,Trema orientalis,379,>=30,1,0.00263852242744
+2021,Mallotus paniculatus var. paniculatus,1341,1-<5,1057,0.788217747949
+2021,Mallotus paniculatus var. paniculatus,1341,5-<10,262,0.195376584638
+2021,Mallotus paniculatus var. paniculatus,1341,10-<15,20,0.0149142431022
+2021,Mallotus paniculatus var. paniculatus,1341,15-<20,1,0.000745712155108
+2021,Mallotus paniculatus var. paniculatus,1341,20-<25,1,0.000745712155108
+2021,Mallotus paniculatus var. paniculatus,1341,25-<30,0,0
+2021,Mallotus paniculatus var. paniculatus,1341,>=30,0,0
+2021,Rhus chinensis var. roxburghii,88,1-<5,47,0.534090909091
+2021,Rhus chinensis var. roxburghii,88,5-<10,26,0.295454545455
+2021,Rhus chinensis var. roxburghii,88,10-<15,9,0.102272727273
+2021,Rhus chinensis var. roxburghii,88,15-<20,4,0.0454545454545
+2021,Rhus chinensis var. roxburghii,88,20-<25,2,0.0227272727273
+2021,Rhus chinensis var. roxburghii,88,25-<30,0,0
+2021,Rhus chinensis var. roxburghii,88,>=30,0,0
+2021,Hibiscus taiwanensis,15,1-<5,10,0.666666666667
+2021,Hibiscus taiwanensis,15,5-<10,2,0.133333333333
+2021,Hibiscus taiwanensis,15,10-<15,3,0.2
+2021,Hibiscus taiwanensis,15,15-<20,0,0
+2021,Hibiscus taiwanensis,15,20-<25,0,0
+2021,Hibiscus taiwanensis,15,25-<30,0,0
+2021,Hibiscus taiwanensis,15,>=30,0,0
+2021,Litsea cubeba,26,1-<5,9,0.346153846154
+2021,Litsea cubeba,26,5-<10,16,0.615384615385
+2021,Litsea cubeba,26,10-<15,1,0.0384615384615
+2021,Litsea cubeba,26,15-<20,0,0
+2021,Litsea cubeba,26,20-<25,0,0
+2021,Litsea cubeba,26,25-<30,0,0
+2021,Litsea cubeba,26,>=30,0,0
+2023,Trema orientalis,357,1-<5,35,0.0980392156863
+2023,Trema orientalis,357,5-<10,93,0.260504201681
+2023,Trema orientalis,357,10-<15,117,0.327731092437
+2023,Trema orientalis,357,15-<20,73,0.204481792717
+2023,Trema orientalis,357,20-<25,26,0.0728291316527
+2023,Trema orientalis,357,25-<30,9,0.0252100840336
+2023,Trema orientalis,357,>=30,4,0.0112044817927
+2023,Mallotus paniculatus var. paniculatus,1267,1-<5,975,0.76953433307
+2023,Mallotus paniculatus var. paniculatus,1267,5-<10,273,0.21546961326
+2023,Mallotus paniculatus var. paniculatus,1267,10-<15,17,0.0134175217048
+2023,Mallotus paniculatus var. paniculatus,1267,15-<20,1,0.000789265982636
+2023,Mallotus paniculatus var. paniculatus,1267,20-<25,1,0.000789265982636
+2023,Mallotus paniculatus var. paniculatus,1267,25-<30,0,0
+2023,Mallotus paniculatus var. paniculatus,1267,>=30,0,0
+2023,Rhus chinensis var. roxburghii,92,1-<5,42,0.45652173913
+2023,Rhus chinensis var. roxburghii,92,5-<10,35,0.380434782609
+2023,Rhus chinensis var. roxburghii,92,10-<15,11,0.119565217391
+2023,Rhus chinensis var. roxburghii,92,15-<20,1,0.0108695652174
+2023,Rhus chinensis var. roxburghii,92,20-<25,3,0.0326086956522
+2023,Rhus chinensis var. roxburghii,92,25-<30,0,0
+2023,Rhus chinensis var. roxburghii,92,>=30,0,0
+2023,Hibiscus taiwanensis,10,1-<5,5,0.5
+2023,Hibiscus taiwanensis,10,5-<10,3,0.3
+2023,Hibiscus taiwanensis,10,10-<15,2,0.2
+2023,Hibiscus taiwanensis,10,15-<20,0,0
+2023,Hibiscus taiwanensis,10,20-<25,0,0
+2023,Hibiscus taiwanensis,10,25-<30,0,0
+2023,Hibiscus taiwanensis,10,>=30,0,0
+2023,Litsea cubeba,15,1-<5,5,0.333333333333
+2023,Litsea cubeba,15,5-<10,9,0.6
+2023,Litsea cubeba,15,10-<15,1,0.0666666666667
+2023,Litsea cubeba,15,15-<20,0,0
+2023,Litsea cubeba,15,20-<25,0,0
+2023,Litsea cubeba,15,25-<30,0,0
+2023,Litsea cubeba,15,>=30,0,0
+2025,Trema orientalis,318,1-<5,13,0.0408805031447
+2025,Trema orientalis,318,5-<10,68,0.213836477987
+2025,Trema orientalis,318,10-<15,104,0.327044025157
+2025,Trema orientalis,318,15-<20,83,0.261006289308
+2025,Trema orientalis,318,20-<25,33,0.103773584906
+2025,Trema orientalis,318,25-<30,11,0.0345911949686
+2025,Trema orientalis,318,>=30,6,0.0188679245283
+2025,Mallotus paniculatus var. paniculatus,1030,1-<5,717,0.696116504854
+2025,Mallotus paniculatus var. paniculatus,1030,5-<10,293,0.284466019417
+2025,Mallotus paniculatus var. paniculatus,1030,10-<15,19,0.0184466019417
+2025,Mallotus paniculatus var. paniculatus,1030,15-<20,0,0
+2025,Mallotus paniculatus var. paniculatus,1030,20-<25,0,0
+2025,Mallotus paniculatus var. paniculatus,1030,25-<30,1,0.000970873786408
+2025,Mallotus paniculatus var. paniculatus,1030,>=30,0,0
+2025,Rhus chinensis var. roxburghii,81,1-<5,23,0.283950617284
+2025,Rhus chinensis var. roxburghii,81,5-<10,37,0.456790123457
+2025,Rhus chinensis var. roxburghii,81,10-<15,13,0.16049382716
+2025,Rhus chinensis var. roxburghii,81,15-<20,4,0.0493827160494
+2025,Rhus chinensis var. roxburghii,81,20-<25,3,0.037037037037
+2025,Rhus chinensis var. roxburghii,81,25-<30,1,0.0123456790123
+2025,Rhus chinensis var. roxburghii,81,>=30,0,0
+2025,Hibiscus taiwanensis,6,1-<5,1,0.166666666667
+2025,Hibiscus taiwanensis,6,5-<10,2,0.333333333333
+2025,Hibiscus taiwanensis,6,10-<15,3,0.5
+2025,Hibiscus taiwanensis,6,15-<20,0,0
+2025,Hibiscus taiwanensis,6,20-<25,0,0
+2025,Hibiscus taiwanensis,6,25-<30,0,0
+2025,Hibiscus taiwanensis,6,>=30,0,0
+2025,Litsea cubeba,3,1-<5,1,0.333333333333
+2025,Litsea cubeba,3,5-<10,2,0.666666666667
+2025,Litsea cubeba,3,10-<15,0,0
+2025,Litsea cubeba,3,15-<20,0,0
+2025,Litsea cubeba,3,20-<25,0,0
+2025,Litsea cubeba,3,25-<30,0,0
+2025,Litsea cubeba,3,>=30,0,0
